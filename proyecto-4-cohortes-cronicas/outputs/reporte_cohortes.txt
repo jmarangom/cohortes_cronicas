@@ -1,0 +1,39 @@
+=================================================================
+  REPORTE EJECUTIVO — GESTION DEL RIESGO COHORTES CRONICAS
+  EPS Demo | HTA + DM2 | Periodo analizado: 2023-2024
+=================================================================
+
+1. DISTRIBUCION DE RIESGO EN LA COHORTE
+--------------------------------------------------
+   Bajo        : 3,716 pacientes (46.5%)
+   Moderado    : 1,488 pacientes (18.6%)
+   Alto        :   755 pacientes (9.4%)
+   Critico     : 2,041 pacientes (25.5%)
+
+2. ALERTAS CRITICAS
+--------------------------------------------------
+   2,041 pacientes en nivel CRITICO requieren
+   intervencion INMEDIATA del programa de gestion del riesgo.
+   HbA1c promedio (Critico): 9.8%
+   Dias sin cita (Critico):  198 dias
+
+3. VALIDACION DEL CLUSTERING K-MEANS
+--------------------------------------------------
+   Silhouette Score: 0.304  (>0.30 = segmentacion aceptable)
+
+4. IMPACTO ECONOMICO PROYECTADO
+--------------------------------------------------
+   Ahorro total estimado con programa preventivo:
+   $7.42 miles de millones de COP
+   Segmento de mayor ROI: Alto Riesgo
+
+5. INTERVENCIONES RECOMENDADAS POR NIVEL
+--------------------------------------------------
+   Bajo:     Consulta anual + educacion paciente
+   Moderado: Consulta semestral + revision medicamentos
+   Alto:     Llamada mensual de enfermeria + ajuste terapeutico
+   Critico:  Gestion activa de caso + alerta UCI + interconsulta
+
+=================================================================
+   Datos 100% sinteticos — portafolio educativo — Ley 1581/2012
+=================================================================
